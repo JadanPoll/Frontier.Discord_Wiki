@@ -8,3 +8,4 @@ requests-oauthlib
 python-dotenv
 flask-socketio
 eventlet
+gunicorn
